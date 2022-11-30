@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from dataclasses import field
+from typing import Any
 
 from test.test import add
 
@@ -41,15 +42,14 @@ class BankRecord:
     def __init__(self, name):
         print('__inti__ method called')
         print('-'*100, end='\n\n')
-        self.record = {
+        self.record: dict[str, Any] = {
             'name': name,
             'balance': 0,
             'transaction': list(),
         }
 
-        self.last_transaction = None
-        self.reverted = 0
-        self.old_balance = 0
+        self.last_transaction: Transaction = None
+        self.old_balance: int = 0
 
     def __enter__(self):
         print('__enter__ method called!!')
@@ -68,11 +68,11 @@ class BankRecord:
 
     def __setitem__(self, key, new_value):
         if key == 'balance' and new_value is not None \
-                and new_value + self.get_balance() >= 0:
+                and add(new_value, self.get_balance()) >= 0:
             self.record[key] = add(self.record[key], new_value)
 
         elif key == 'transaction' and new_value is not None:
-            if new_value + self.old_balance >= 0:
+            if add(new_value, self.old_balance) >= 0:
                 self.last_transaction = Transaction(new_value)
                 self.old_balance = self.get_balance()
                 self.last_transaction['status'] = 's'
@@ -129,7 +129,7 @@ if __name__ == '__main__':
         sam()
         print(0 in sam)
 
-    sam.update_balance(-200)
+    sam.update_balance('end')
     print('Balances Missing Key : ', sam['balances'])
     sam()
 

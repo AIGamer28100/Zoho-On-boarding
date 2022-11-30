@@ -9,7 +9,7 @@ ___
 
 * `poetry` is **`Package and Dependency Manager for Python`**. They are not only to install packages but they are also used to manage the dependency of those packages.
 
-* `conda` accordingmy view, it is a combination of all the above having **`Package, Dependecy and Environment Manager`** not only for Python but also other languages like - `R, Ruby, Lua, Scala, Java, Javascript, C/C++, FORTRON and etc`.
+* `conda` according my view, it is a combination of all the above having **`Package, Dependecy and Environment Manager`** not only for Python but also other languages like - `R, Ruby, Lua, Scala, Java, Javascript, C/C++, FORTRON and etc`.
 
 
 
@@ -39,3 +39,34 @@ My understandiing from running several tests are that.
 1. `Generator's` are slightly slower than direct `simple function`. The difference in time is: [~0.05] seconds
 
 2. But, on the contrary the `simple function` comsume more memory than `Generator's`. The difference in the memory is [~0.22] MB
+
+
+___
+
+### Python Functions are said to be `First Class Objects`.
+
+| | | | |
+|-|-|-|-|
+
+> ___Ans.___ This means that functions may be stored in data structures, passed as arguments, or used in contril structure.
+
+#### **Properties of `first class functions`:**
+> * A `Function` can be `passed or returned` from a `different function`.
+> * Storing `Functions as variables` is possible.
+> * `Functions` can be stored in a data strutrue such as `Hash tables, lists, dictionary, etc.`
+> * `Functions` are an instance of Object type [^1].
+
+
+___
+
+
+The Difference between normal `def function` and `lambda function` is simply nothing but simplicity.
+In a normal `def functions` we can perform multiple `expressions, nested conditions/loops, printing, raising error's, importing libraries, calling sub functions/different functions and etc.` and only returns unless and until it is explicitly mentioned.
+
+*Whereas*, a `lambda functions` are single-line functions that reruns an object by default. It also doesn't compulsorily hold a function name in the local namespace like a normal `def function`
+
+The key advantage for `lambda functions` is that, it execution time is relativly faster for the same operation.
+
+___
+
+[^1]: An `object type` is a user-defined aggregated datatype that contains data structure's along with the functions and procedures needed to manipulate the data's.
