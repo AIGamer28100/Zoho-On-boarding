@@ -36,6 +36,6 @@ ___
 
 My understandiing from running several tests are that.
 
-1. `Generator's` are slightly slower than direct `simple function`. The difference in time is: [~0.05] seconds 
-   
+1. `Generator's` are slightly slower than direct `simple function`. The difference in time is: [~0.05] seconds
+
 2. But, on the contrary the `simple function` comsume more memory than `Generator's`. The difference in the memory is [~0.22] MB
