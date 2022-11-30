@@ -1,0 +1,42 @@
+(venv) Onboarding Exercises$ python read_file.py 
+Memory usage before: [19.58984375]MB
+whole file
+Filename: /home/hari-16245/Work/Onboarding Exercises/read_file.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+     5     19.8 MiB     19.8 MiB           1   @profile()
+     6                                         def print_file():
+     7     19.8 MiB      0.0 MiB           1       print("whole file")
+     8     19.8 MiB      0.0 MiB           1       file = open('text.txt', 'r')
+     9     26.3 MiB      6.4 MiB           1       lines = file.readlines()
+    10     26.3 MiB      0.0 MiB           1       file.close()
+    11     26.3 MiB      0.0 MiB       10006       return [i for i in lines]
+
+
+
+ 0.24886533799872268
+
+ ****************************************************************************************************
+
+Memory usage after: [26.55078125]MB
+(venv) Onboarding Exercises$ python yield_file.py 
+Memory usage before: [19.671875]MB
+yield file
+Filename: /home/hari-16245/Work/Onboarding Exercises/yield_file.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    18     19.9 MiB     19.9 MiB           1   @profile()
+    19                                         def print_lines():
+    20     19.9 MiB      0.0 MiB           1       print('yield file');
+    21     26.4 MiB      6.4 MiB       10006       return [i for i in yield_lines()]
+
+
+
+ 0.29376727099588607
+
+ ****************************************************************************************************
+
+Memory usage after: [26.375]MB
+(venv) Onboarding Exercises$ 
