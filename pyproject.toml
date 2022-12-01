@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "onboarding exercises"
+version = "0.1.0"
+description = ""
+authors = ["hari-16245 <hari-16245@hari-16245.csez.zohocorpin.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+memory-profiler = "^0.61.0"
+
+[tool.poetry.dev-dependencies]
+pre-commit = "^2.20.0"
+black = "^22.10.0"
+isort = "^5.10.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
