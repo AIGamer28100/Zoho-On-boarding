@@ -10,7 +10,7 @@ memory-profiler = "^0.61.0"
 
 [tool.poetry.dev-dependencies]
 pre-commit = "^2.20.0"
-black = "^22.10.0"
+black = "^26.3.1"
 isort = "^5.10.1"
 
 [build-system]
